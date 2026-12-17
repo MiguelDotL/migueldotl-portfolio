@@ -15,6 +15,6 @@ export const RESUME_PATH = '/resources/miguel_lozano_resume_2026.pdf';
 
 // ── Key external URLs ─────────────────────────────────────────────────────────
 
-export const LINKEDIN_URL = 'https://www.linkedin.com/in/migueldot/';
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/migueldotl/';
 export const GITHUB_URL = '//github.com/MiguelDotL';
 export const DUOLINGO_URL = '//www.duolingo.com/profile/MiguelDotL';
