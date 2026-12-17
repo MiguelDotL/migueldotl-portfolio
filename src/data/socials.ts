@@ -18,7 +18,7 @@ export const NAV_SOCIALS = [
     {
         className: 'linked-in',
         icon: linkedInIcon,
-        url: 'https://www.linkedin.com/in/migueldot/',
+        url: 'https://www.linkedin.com/in/migueldotl/',
         label: 'LinkedIn'
     },
     {

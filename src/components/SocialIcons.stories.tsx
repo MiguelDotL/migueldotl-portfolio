@@ -60,7 +60,7 @@ export const NavBarSocials: Story = {
             {
                 className: 'linked-in',
                 icon: linkedInIcon,
-                url: 'https://www.linkedin.com/in/migueldot/',
+                url: 'https://www.linkedin.com/in/migueldotl/',
                 label: 'LinkedIn'
             },
             {
@@ -99,7 +99,7 @@ export const Playground: Story = {
             {
                 className: 'linked-in',
                 icon: linkedInIcon,
-                url: 'https://www.linkedin.com/in/migueldot/',
+                url: 'https://www.linkedin.com/in/migueldotl/',
                 label: 'LinkedIn'
             },
             {
@@ -123,7 +123,7 @@ export const HoverInteracted: Story = {
             {
                 className: 'linked-in',
                 icon: linkedInIcon,
-                url: 'https://www.linkedin.com/in/migueldot/',
+                url: 'https://www.linkedin.com/in/migueldotl/',
                 label: 'LinkedIn'
             }
         ],
